@@ -1,0 +1,157 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilos de header */
+
+header {
+    background-color: #223A49;
+    width: 100%;
+}
+
+header a img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+header .navbar .bg-mundofilo{
+  background-color: #233A49;
+}
+
+header .navbar.bg-mundofilo, .navbar-brand,
+.navbar.bg-mundofilo .nav-link{
+  color: white;
+}
+
+.navbar.bg-mundofilo .dropdown-menu{
+  background-color: #233A49;
+  border: none;
+}
+
+.navbar.bg-mundofilo .dropdown-item{
+  color: white;
+}
+
+.navbar .nav-link:hover{
+    background-color: #BC6C3E;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.dropdown-menu .dropdown-item:hover{
+    background-color: #BC6C3E;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+/* Estilos de main */
+
+main{
+    text-align: center;
+}
+
+main h1, main h2, main h3, main h4{
+    color: #BC6C3E;
+}
+
+main ul li{
+    list-style: none;
+}
+
+/* Estilos section */
+
+.productos .destacados {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+    gap: 2rem;
+  }
+
+.destacados{
+    padding: 10px;
+}
+
+a{
+    text-decoration: none;
+    color: #BC6C3E;
+}
+
+.mas{
+    text-align: center;
+}
+
+.productos .destacados article{
+    margin-bottom: 1rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.productos .destacados article:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    border-color: #BC6C3E;
+}
+
+
+section h2, section h3{
+    color: #BC6C3E;
+}
+
+section article{
+    background-color: #223a49d8;
+  border: 0.2rem solid #bc6c3e70;
+  border-radius: 20px;
+  color: whitesmoke;
+  padding: 0.5rem;
+  width: 90%;
+  max-width: 250px;
+  margin: 0 auto 1.5rem auto;
+}
+
+
+/* estilos footer */
+footer ul li{
+    list-style: none;
+}
+
+footer .redes{
+    background-color: #223A49;
+    text-align: center;
+    color: whitesmoke;
+}
+
+footer h3{
+    color: #BC6C3E;
+}
+
+/* ESTILOS PARA DESKTOP */
+@media (min-width: 1024px) {
+
+  /* Header: vuelve a usar flex para alinear logo y menú */
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem;
+  }
+
+  header img {
+    max-width: 200px; /* un poco más grande que en mobile */
+  }
+
+  /* Productos: 4 artículos por fila */
+  .productos .destacados {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem; /* espacio entre artículos */
+    justify-items: center;
+  }
+  
+  footer{
+    text-align: center;
+  }
+}
